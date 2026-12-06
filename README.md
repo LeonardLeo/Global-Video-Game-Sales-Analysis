@@ -1,14 +1,14 @@
 # Video Game Sales Analysis
 
-This project examines video game sales by platform, genre, publisher and region. I used Python for the data analysis and Power BI to present the results in an interactive report.
+I wanted to see which types of video games sold well in different parts of the world. Were the genres that were popular in North America just as popular in Japan? I also looked at which platforms and publishers had the highest sales and how much of worldwide sales came from the best-selling games.
 
-The analysis covers 16,327 records with release years ranging from 1980 to 2020. I wanted to compare the performance of different gaming platforms, identify the genres that sold well in each region and see how much of the total sales came from the best-selling games.
+I worked with 16,327 game release records covering 1980 to 2020, using Python to analyse the data and Power BI to build an interactive report.
 
 ![Sales by platform and region](docs/sales-overview.svg)
 
 ## Dataset
 
-The [dataset](data/video_game_sales_powerbi_export.csv) contains 11,360 distinct game titles across 31 platforms and 12 genres. A game released on several platforms can appear more than once. For example, sales of a title on the PlayStation 2 and sales of the same title on the Xbox are recorded separately. Each row is therefore treated as a game release on a particular platform when calculating sales per record.
+The [dataset](data/video_game_sales_powerbi_export.csv) contains 11,360 distinct game titles across 31 platforms and 12 genres. Games released on more than one platform appear separately. For example, a game's PlayStation 2 sales and Xbox sales have their own records. I used each of these records as a separate release when calculating average sales.
 
 | Column | Description |
 | --- | --- |
@@ -25,11 +25,11 @@ The [dataset](data/video_game_sales_powerbi_export.csv) contains 11,360 distinct
 | Global_Sales | Worldwide sales |
 | Year (groups), Year (Fixed), Year (Updated) | Additional year fields used in the Power BI model |
 
-The CSV does not include a definition of the sales units or identify the upstream data provider. All figures in this analysis are reported on the scale used in the dataset. They should not be read as monetary revenue.
+Sales figures are shown as recorded in the CSV. The original data provider and unit of measurement are not specified, so the figures are not treated as revenue.
 
 ## Data preparation
 
-Before aggregating sales, the Python script checks for missing fields, duplicate rank identifiers, invalid release years and negative or non-finite sales values. A SHA-256 check ensures that the same source file is used whenever the analysis is run.
+Before calculating the sales totals, I checked for missing values, duplicate ranks, invalid release years and negative or non-finite sales figures. The script also checks the file's SHA-256 hash to verify that the source data has not changed.
 
 | Data quality check | Result |
 | --- | ---: |
@@ -40,7 +40,7 @@ Before aggregating sales, the Python script checks for missing fields, duplicate
 | Publishers recorded as Unknown | 100 |
 | Differences between Year and Year (Updated) | 0 |
 
-I kept the records with missing publisher information because they still contain valid sales data. Removing them would reduce the overall sales totals. The repeated title, platform and year combination is also retained, as those three fields alone are not enough to establish that two records represent the same release.
+I kept the records without a known publisher because their sales figures are still useful. I also kept the repeated title, platform and year combination since there was not enough information to establish whether it was a duplicate.
 
 ### Regional and global sales
 
@@ -52,7 +52,7 @@ The sum of North American, European, Japanese and Other sales differs slightly f
 | 0.01 | 4,426 |
 | 0.02 | 10 |
 
-Independent rounding could explain these differences. Global comparisons use the Global_Sales column as provided. Regional percentages are calculated using the sum of the four regional columns so that the percentages add up to approximately 100%.
+The differences may be due to rounding. I used `Global_Sales` for worldwide totals and the sum of the four regional columns when calculating regional market shares.
 
 ## Analysis and findings
 
@@ -68,7 +68,7 @@ The PlayStation 2 recorded the highest combined sales of any platform in the dat
 | Wii | 909.81 |
 | Nintendo DS | 818.96 |
 
-Total sales alone are not enough to compare platforms with libraries of different sizes. The analysis also calculates the number of releases and mean sales per release for each platform. This allows platforms with fewer games to be compared with those that have a much larger catalogue.
+Some platforms had far more games than others. To account for that, I calculated the number of releases and average sales per release alongside the total for each platform.
 
 ### Publisher performance
 
@@ -80,7 +80,7 @@ Total sales alone are not enough to compare platforms with libraries of differen
 | Sony Computer Entertainment | 607.28 |
 | Ubisoft | 473.54 |
 
-Nintendo leads the publisher totals and accounts for about a fifth of global sales in the dataset. Publisher names are grouped as recorded, rather than combined according to current company ownership. These figures cover game sales in the dataset, not the publishers' wider business activities.
+Nintendo accounts for about a fifth of all global sales in the dataset. I grouped publishers by the names recorded in the data, without combining companies that now share the same owner.
 
 ### Genre performance
 
@@ -92,7 +92,7 @@ Nintendo leads the publisher totals and accounts for about a fifth of global sal
 | Role-Playing | 923.84 |
 | Platform | 829.15 |
 
-Action games lead global sales, but the regional comparison shows that the same genre does not lead in every market.
+Action games had the highest global sales, followed by Sports and Shooter games. The picture was different in Japan.
 
 ### Regional sales
 
@@ -103,29 +103,29 @@ Action games lead global sales, but the regional comparison shows that the same 
 | Japan | 1,284.30 | 14.6% | Role-Playing |
 | Other | 789.01 | 9.0% | Action |
 
-North America accounts for almost half of the recorded regional sales. Japan has a smaller share of the overall total, but its best-selling genre is Role-Playing rather than Action.
+North America accounts for nearly half of the combined regional sales. Action games lead in North America and Europe, while Role-Playing games lead in Japan.
 
-To compare genres between markets of different sizes, the analysis calculates the percentage of each region's sales attributable to each genre. For example, Japanese sales of Role-Playing games are divided by total Japanese sales. This allows the relative performance of a genre to be compared between regions without the results being dominated by the size of the North American market.
+Comparing sales totals across regions would favour larger markets such as North America. I therefore calculated each genre's share of sales within its own region. This makes it easier to compare how popular a genre is in each market.
 
 ### Sales by release year
 
 Games released in 2008 account for the highest combined global sales. The dataset contains 1,428 records for that year and 1,431 for 2009, although the combined sales of the 2009 releases are lower.
 
-The year column describes when a game was released, not when individual purchases took place. The chart groups the recorded sales of games by their release year. It is therefore not a year-by-year record of transactions in the gaming industry.
+The chart groups games by the year they were released. Sales of games released in 2008, for example, may have taken place in later years.
 
-Although the dataset extends to 2020, it contains very few releases after 2016. Only three records are from 2017 and one is from 2020. There are no records for 2018 or 2019. The chart distinguishes these later years to avoid presenting gaps in the data as a decline in industry sales.
+There is very little data after 2016: three releases in 2017, none in 2018 or 2019, and one in 2020. These years are marked separately on the chart because the data is too sparse to draw conclusions about the market during that period.
 
 ### Sales concentration
 
 The combined global sales figure for the dataset is 8,820.36. The 164 best-selling releases account for 21.2% of this total, despite representing only about 1% of all records.
 
-This is one reason the project includes both total sales and average sales per release. A publisher or platform can have a high total because of a few particularly successful games, a large number of releases, or a combination of both.
+With such a large share of sales coming from a small number of games, it is worth looking at average sales per release as well as total sales.
 
 ## Power BI report
 
 Download the [Power BI report](VGSales%20Report.pbix) and open it using Power BI Desktop. The report provides an interactive view of the sales data, with comparisons by platform, publisher, genre and region.
 
-The Python analysis can also be used independently of Power BI. It generates the numerical summaries and charts directly from the CSV.
+You can also run the Python scripts without Power BI to generate the summary tables and charts from the CSV.
 
 ## Running the Python analysis
 
@@ -144,7 +144,7 @@ python data_audit.py
 python visualise.py
 ```
 
-The audit command checks the dataset. The visualisation command runs the analysis, saves the summary tables and produces the charts. All files are written to the `results/` directory.
+The audit script checks the data, while `visualise.py` runs the analysis and saves the following tables and charts to `results/`.
 
 | Output | Contents |
 | --- | --- |
@@ -173,8 +173,8 @@ requirements.txt       Python dependencies
 VGSales Report.pbix    Interactive Power BI report
 ```
 
-The Python workflow has five automated tests covering source integrity, duplicate rank validation, group totals and execution of the complete analysis. All five passed on the full dataset. The [GitHub Actions results](https://github.com/LeonardLeo/Video-Games-Sales-Analysis/actions/runs/47646992335) and [numerical summary](docs/verified-summary.json) are available for reference. The tests do not cover the Power BI report itself.
+All five Python tests passed on the full dataset. They cover file integrity, duplicate ranks, grouped sales totals and execution of the analysis. See the [GitHub Actions test run](https://github.com/LeonardLeo/Video-Games-Sales-Analysis/actions/runs/47646992335) and [numerical summary](docs/verified-summary.json). The Power BI report is outside the scope of these tests.
 
 ## Data limitations
 
-The analysis is limited to the releases and sales figures present in the dataset. It does not contain transaction dates, selling prices, development costs or profit margins. It cannot be used to estimate current market share or changes in revenue. The exact upstream source, sales units and redistribution terms have not been confirmed.
+The dataset contains historical game releases and sales figures, but no transaction dates, prices, costs or profit margins. It is useful for comparing the games it covers, rather than estimating current market share or revenue trends. The original data source, sales units and redistribution terms remain unconfirmed.
