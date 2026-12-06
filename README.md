@@ -8,11 +8,11 @@ This project explores those differences using historical game sales data. It bri
 
 ## Where the data comes from
 
-The original analysis was built in Power BI. The table used in that report has been recovered and saved as [a CSV file](data/video_game_sales_powerbi_export.csv), making it possible to reproduce the analysis without needing access to the original external data connection.
+The analysis uses the [video game sales dataset](data/video_game_sales_powerbi_export.csv) included in this repository. The same data is used for the Power BI report and the Python analysis, so the results can be explored interactively or reproduced directly from the CSV.
 
-The recovered file contains 16,327 records, 11,360 distinct game titles, 31 platforms and 12 genres. Release years range from 1980 to 2020. A record generally represents a game released on a particular platform, rather than an entirely unique game. This matters because some titles are available on several platforms.
+The dataset contains 16,327 records, 11,360 distinct game titles, 31 platforms and 12 genres. Release years range from 1980 to 2020. A record generally represents a game released on a particular platform, rather than an entirely unique game. This matters because some titles are available on several platforms.
 
-The original upstream source and exact sales units have not been independently established from the recovered export. The analysis therefore reports values on the recorded sales scale rather than presenting them as revenue or claiming a confirmed number of physical copies. The source resembles the widely circulated video game sales dataset, but a matching column layout alone does not establish its precise version or licence.
+The upstream data provider and exact sales units are not documented in the dataset. The analysis therefore reports values on the recorded sales scale rather than presenting them as revenue or claiming a confirmed number of physical copies. The source resembles the widely circulated video game sales dataset, but a matching column layout alone does not establish its precise version or licence.
 
 ### Understanding the columns
 
@@ -32,7 +32,7 @@ The first step is to decide what a row represents before grouping the data. For 
 
 ## Preparing the data
 
-The recovered CSV remains unchanged. The data loading script checks its SHA-256 hash, which is a fingerprint calculated from the exact bytes of the file. This helps ensure that every run is using the same recovered table.
+The source data remains unchanged throughout the analysis. The loading script checks a SHA-256 fingerprint to ensure that each run uses the same dataset.
 
 The script also checks that all required columns are present, sales values are finite and nonnegative, rank identifiers are unique, and the recorded years fall within the supplied range.
 
@@ -84,11 +84,11 @@ A useful way to look beyond the biggest titles is to ask how much of the total c
 
 This helps illustrate why an average can be misleading when the distribution contains a small number of extremely successful releases. A complete comparison should look at the distribution as well as its overall total.
 
-## Opening the original Power BI report
+## Exploring the Power BI report
 
-The [original PBIX report](VGSales%20Report.pbix) can be downloaded and opened in Power BI Desktop. It is retained alongside the recovered model table.
+The [Power BI report](VGSales%20Report.pbix) can be downloaded and opened in Power BI Desktop.
 
-The report was designed to allow interactive exploration of the sales data. The Python work provides a separate reproducible route to the source table, aggregate results and charts. It does not change the original report's DAX measures or visuals. The report has not been reopened or retested in Power BI Desktop as part of this work.
+The report provides an interactive view of sales across platforms, genres, publishers and regions. The Python scripts provide a separate way to reproduce the numerical summaries and charts. The automated tests cover the Python analysis, not the Power BI report.
 
 ## Running the Python analysis
 
@@ -124,14 +124,14 @@ The final command executes the descriptive analysis and generates all three char
 ## How the code fits together
 
 ```text
-data/                  Recovered CSV from the Power BI model
-data_audit.py          Loads and validates the original export
+data/                  Video game sales dataset
+data_audit.py          Loads and validates the dataset
 analysis.py            Groups the data and calculates the summaries
 visualise.py           Runs the analysis and generates the charts
 test_analysis.py       Regression tests, including full-data execution
 docs/                  Verified overview chart and numerical summary
 requirements.txt       Python dependencies
-VGSales Report.pbix    Original interactive Power BI report
+VGSales Report.pbix    Interactive Power BI report
 ```
 
 The separation between the scripts is intentional. Someone learning data analysis can start with the loading and checking steps before looking at how groups and percentages are calculated. The charts are generated from the same summary tables rather than using separately entered values.
@@ -140,6 +140,6 @@ All five automated tests and the complete original-data pipeline passed in [this
 
 ## Scope of the findings
 
-The dataset is a historical snapshot with uneven coverage, not a complete record of the gaming market. It does not establish prices, development costs, profit margins, current platform popularity or sales dates. Publisher and genre labels are used as supplied rather than consolidated into modern corporate groups. The original external data source and redistribution terms should be confirmed before further redistribution.
+The dataset is a historical snapshot with uneven coverage, not a complete record of the gaming market. It does not establish prices, development costs, profit margins, current platform popularity or sales dates. Publisher and genre labels are used as supplied rather than consolidated into modern corporate groups. The upstream data source and redistribution terms are unconfirmed.
 
 Within those boundaries, the project offers a practical way to explore the relationship between release cohorts, platforms, genres, publishers and recorded regional sales.
