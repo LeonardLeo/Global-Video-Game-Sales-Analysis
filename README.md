@@ -1,8 +1,8 @@
 # Video Game Sales Analysis
 
-I wanted to see which types of video games sold well in different parts of the world. Were the genres that were popular in North America just as popular in Japan? I also looked at which platforms and publishers had the highest sales and how much of worldwide sales came from the best-selling games.
+For this project, I worked with sales data for video games released between 1980 and 2020. I looked at the best-selling games, publishers, genres and gaming platforms, and compared sales across different regions. Action games, for example, had the highest sales in North America and Europe, while role-playing games sold the most in Japan.
 
-I worked with 16,327 game release records covering 1980 to 2020, using Python to analyse the data and Power BI to build an interactive report.
+The dataset contains 16,327 records. I used Power BI for the interactive report and Python to check the data, calculate sales totals and create charts.
 
 ![Sales by platform and region](docs/sales-overview.svg)
 
