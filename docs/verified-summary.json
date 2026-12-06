@@ -1,0 +1,106 @@
+{
+  "audit": {
+    "rows": 16327,
+    "columns": 14,
+    "distinct_titles": 11360,
+    "platforms": 31,
+    "genres": 12,
+    "year_min": 1980,
+    "year_max": 2020,
+    "duplicate_rows": 0,
+    "duplicate_title_platform_year": 1,
+    "publisher_na": 36,
+    "publisher_unknown": 100,
+    "year_disagreements": 0,
+    "regional_rounding_difference_counts": {
+      "0.0": 11891,
+      "0.01": 4426,
+      "0.02": 10
+    },
+    "recorded_sales_totals": {
+      "NA_Sales": 4333.43,
+      "EU_Sales": 2409.12,
+      "JP_Sales": 1284.3,
+      "Other_Sales": 789.01,
+      "Global_Sales": 8820.36
+    },
+    "release_year_counts": {
+      "1980": 9,
+      "1981": 46,
+      "1982": 36,
+      "1983": 17,
+      "1984": 14,
+      "1985": 14,
+      "1986": 21,
+      "1987": 16,
+      "1988": 15,
+      "1989": 17,
+      "1990": 16,
+      "1991": 41,
+      "1992": 43,
+      "1993": 60,
+      "1994": 121,
+      "1995": 219,
+      "1996": 263,
+      "1997": 289,
+      "1998": 379,
+      "1999": 338,
+      "2000": 349,
+      "2001": 482,
+      "2002": 829,
+      "2003": 775,
+      "2004": 763,
+      "2005": 941,
+      "2006": 1008,
+      "2007": 1202,
+      "2008": 1428,
+      "2009": 1431,
+      "2010": 1259,
+      "2011": 1139,
+      "2012": 657,
+      "2013": 546,
+      "2014": 582,
+      "2015": 614,
+      "2016": 344,
+      "2017": 3,
+      "2020": 1
+    }
+  },
+  "leading_genres_by_region": {
+    "NA_Sales": "Action",
+    "EU_Sales": "Action",
+    "JP_Sales": "Role-Playing",
+    "Other_Sales": "Action"
+  },
+  "regional_shares_percent": {
+    "NA_Sales": 49.155,
+    "EU_Sales": 27.327,
+    "JP_Sales": 14.568,
+    "Other_Sales": 8.95
+  },
+  "top_one_percent_records": 164,
+  "top_one_percent_sales_share": 0.211995,
+  "leading_genres": {
+    "Action": 1722.88,
+    "Sports": 1309.24,
+    "Shooter": 1026.2,
+    "Role-Playing": 923.84,
+    "Platform": 829.15
+  },
+  "leading_platforms": {
+    "PS2": 1233.46,
+    "X360": 969.61,
+    "PS3": 949.35,
+    "Wii": 909.81,
+    "DS": 818.96
+  },
+  "leading_publishers": {
+    "Nintendo": 1784.43,
+    "Electronic Arts": 1093.39,
+    "Activision": 721.41,
+    "Sony Computer Entertainment": 607.28,
+    "Ubisoft": 473.54
+  },
+  "largest_release_cohort": 2008,
+  "interpretation": "Sales attached to release cohorts, not transactions during a calendar year. Sparse coverage after 2016. Source units and provenance require confirmation."
+}
