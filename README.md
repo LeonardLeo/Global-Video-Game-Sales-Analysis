@@ -31,7 +31,13 @@ The original provider and sales units are not documented. The figures are theref
 
 ## Power BI and Python
 
-Download the [Power BI report](VGSales%20Report.pbix) to explore the interactive comparisons in Power BI Desktop. The Python visualisations include the platform market composition shown above, release-year totals, leading genres and platforms, and a regional genre comparison.
+Download the [Power BI report](VGSales%20Report.pbix) to explore the interactive comparisons in Power BI Desktop. The report lets you switch between release-year, genre, platform and publisher comparisons, select a sales region and filter by game title.
+
+![Original Power BI sales report with Japan selected and releases grouped by year band](img1.png)
+
+*Original Power BI report: Japanese sales grouped by release period. The [annual view](img2.png) shows individual release years.*
+
+The Python visualisations include the platform market composition shown above, release-year totals, leading genres and platforms, and a regional genre comparison.
 
 Run the Python analysis using Python 3.11:
 
