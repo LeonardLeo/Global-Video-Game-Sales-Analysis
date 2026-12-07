@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 730" role="img" aria-labelledby="title desc"><title id="title">Where the major platforms sold</title><desc id="desc">Regional sales shares and the regional composition of the eight platforms with highest global sales. Based on 16,327 source records.</desc><rect width="1200" height="730" fill="#fff"/><g font-family="Arial,Helvetica,sans-serif" fill="#262734">
+<text x="72" y="47" font-size="15" font-weight="bold" fill="#575a6b">VIDEO GAME SALES  /  1980–2020</text>
+<text x="72" y="101" font-size="43" font-weight="bold">Where the major platforms sold</text>
+<text x="72" y="137" font-size="17" fill="#575a6b">Eight leading platforms by recorded global sales. Regional totals are shown separately.</text>
+<text x="168" y="186" font-size="20" font-weight="bold">Regional share across all platform records</text>
+<rect x="168.00" y="208" width="454.19" height="32" fill="#3b4d7b"/>
+<text x="395.09578645758893" y="229" text-anchor="middle" font-size="16" font-weight="bold" fill="white">49.2%</text>
+<text x="395.09578645758893" y="262" text-anchor="middle" font-size="15">North America</text>
+<rect x="622.19" y="208" width="252.50" height="32" fill="#b27343"/>
+<text x="748.4428337110617" y="229" text-anchor="middle" font-size="16" font-weight="bold" fill="white">27.3%</text>
+<text x="748.4428337110617" y="262" text-anchor="middle" font-size="15">Europe</text>
+<rect x="874.69" y="208" width="134.61" height="32" fill="#9072a1"/>
+<text x="941.9985435340398" y="229" text-anchor="middle" font-size="16" font-weight="bold" fill="white">14.6%</text>
+<text x="941.9985435340398" y="262" text-anchor="middle" font-size="15">Japan</text>
+<rect x="1009.30" y="208" width="82.70" height="32" fill="#a4a9b4"/>
+<text x="1050.651496280567" y="229" text-anchor="middle" font-size="16" font-weight="bold" fill="#262734">8.9%</text>
+<text x="1050.651496280567" y="262" text-anchor="middle" font-size="15">Other</text>
+<text x="168" y="318" font-size="20" font-weight="bold">Regional sales mix by platform</text>
+<path d="M168 338V632" stroke="#e0e3e9"/>
+<text x="168" y="653" text-anchor="middle" font-size="14">0</text>
+<path d="M296 338V632" stroke="#e0e3e9"/>
+<text x="296" y="653" text-anchor="middle" font-size="14">200</text>
+<path d="M424 338V632" stroke="#e0e3e9"/>
+<text x="424" y="653" text-anchor="middle" font-size="14">400</text>
+<path d="M552 338V632" stroke="#e0e3e9"/>
+<text x="552" y="653" text-anchor="middle" font-size="14">600</text>
+<path d="M680 338V632" stroke="#e0e3e9"/>
+<text x="680" y="653" text-anchor="middle" font-size="14">800</text>
+<path d="M808 338V632" stroke="#e0e3e9"/>
+<text x="808" y="653" text-anchor="middle" font-size="14">1,000</text>
+<path d="M936 338V632" stroke="#e0e3e9"/>
+<text x="936" y="653" text-anchor="middle" font-size="14">1,200</text>
+<path d="M1064 338V632" stroke="#e0e3e9"/>
+<text x="1064" y="653" text-anchor="middle" font-size="14">1,400</text>
+<text x="155" y="364" text-anchor="end" font-size="15">PS2</text>
+<rect x="168.00" y="349" width="366.67" height="22" fill="#3b4d7b"/>
+<rect x="534.67" y="349" width="212.88" height="22" fill="#b27343"/>
+<rect x="747.55" y="349" width="88.03" height="22" fill="#9072a1"/>
+<rect x="835.58" y="349" width="121.90" height="22" fill="#a4a9b4"/>
+<text x="970.4783999999999" y="365" font-size="15" font-weight="bold">1,233.5</text>
+<text x="155" y="399" text-anchor="end" font-size="15">X360</text>
+<rect x="168.00" y="384" width="380.37" height="22" fill="#3b4d7b"/>
+<rect x="548.37" y="384" width="177.93" height="22" fill="#b27343"/>
+<rect x="726.30" y="384" width="7.87" height="22" fill="#9072a1"/>
+<rect x="734.17" y="384" width="54.19" height="22" fill="#a4a9b4"/>
+<text x="801.3584000000001" y="400" font-size="15" font-weight="bold">969.6</text>
+<text x="155" y="434" text-anchor="end" font-size="15">PS3</text>
+<rect x="168.00" y="419" width="248.90" height="22" fill="#3b4d7b"/>
+<rect x="416.90" y="419" width="217.90" height="22" fill="#b27343"/>
+<rect x="634.80" y="419" width="50.69" height="22" fill="#9072a1"/>
+<rect x="685.49" y="419" width="90.12" height="22" fill="#a4a9b4"/>
+<text x="788.6096" y="435" font-size="15" font-weight="bold">949.4</text>
+<text x="155" y="469" text-anchor="end" font-size="15">Wii</text>
+<rect x="168.00" y="454" width="318.32" height="22" fill="#3b4d7b"/>
+<rect x="486.32" y="454" width="169.18" height="22" fill="#b27343"/>
+<rect x="655.50" y="454" width="43.70" height="22" fill="#9072a1"/>
+<rect x="699.20" y="454" width="50.69" height="22" fill="#a4a9b4"/>
+<text x="762.888" y="470" font-size="15" font-weight="bold">909.8</text>
+<text x="155" y="504" text-anchor="end" font-size="15">DS</text>
+<rect x="168.00" y="489" width="248.68" height="22" fill="#3b4d7b"/>
+<rect x="416.68" y="489" width="124.20" height="22" fill="#b27343"/>
+<rect x="540.88" y="489" width="112.01" height="22" fill="#9072a1"/>
+<rect x="652.90" y="489" width="38.59" height="22" fill="#a4a9b4"/>
+<text x="704.4816" y="505" font-size="15" font-weight="bold">819.0</text>
+<text x="155" y="539" text-anchor="end" font-size="15">PS</text>
+<rect x="168.00" y="524" width="214.21" height="22" fill="#3b4d7b"/>
+<rect x="382.21" y="524" width="135.92" height="22" fill="#b27343"/>
+<rect x="518.14" y="524" width="89.46" height="22" fill="#9072a1"/>
+<rect x="607.60" y="524" width="26.04" height="22" fill="#a4a9b4"/>
+<text x="646.6384" y="540" font-size="15" font-weight="bold">727.4</text>
+<text x="155" y="574" text-anchor="end" font-size="15">GBA</text>
+<rect x="168.00" y="559" width="117.84" height="22" fill="#3b4d7b"/>
+<rect x="285.84" y="559" width="47.74" height="22" fill="#b27343"/>
+<rect x="333.57" y="559" width="29.80" height="22" fill="#9072a1"/>
+<rect x="363.37" y="559" width="4.87" height="22" fill="#a4a9b4"/>
+<text x="381.24320000000006" y="575" font-size="15" font-weight="bold">313.6</text>
+<text x="155" y="609" text-anchor="end" font-size="15">PSP</text>
+<rect x="168.00" y="594" width="68.54" height="22" fill="#3b4d7b"/>
+<rect x="236.54" y="594" width="42.98" height="22" fill="#b27343"/>
+<rect x="279.52" y="594" width="48.57" height="22" fill="#9072a1"/>
+<rect x="328.09" y="594" width="26.57" height="22" fill="#a4a9b4"/>
+<text x="367.66239999999993" y="610" font-size="15" font-weight="bold">291.7</text>
+<text x="616" y="677" text-anchor="middle" font-size="15">Recorded regional sales (source units)</text>
+<text x="72" y="708" font-size="13" fill="#575a6b">Labels at bar ends are the separately recorded global totals; minor differences may arise from rounding.</text>
+</g></svg>
