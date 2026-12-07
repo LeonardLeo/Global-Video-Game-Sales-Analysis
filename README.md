@@ -53,4 +53,4 @@ The scripts write their output to `results/`:
 | `portfolio_overview.png` | Regional shares and leading platform sales mix |
 | `release_cohorts.png`, `market_breakdown.png`, `regional_preferences.png` | Additional sales comparisons |
 
-The README figure is a vector version of the regional composition analysis, using the same sales totals as the Python chart. The [previous verified analysis run](https://github.com/LeonardLeo/Global-Video-Game-Sales-Analysis/actions/runs/47649382204) and [numerical summary](docs/verified-summary.json) cover the underlying calculations. The Power BI file is separate from the Python tests.
+The [numerical summary](docs/verified-summary.json) contains the sales totals and data checks. The [Python tests](https://github.com/LeonardLeo/Global-Video-Game-Sales-Analysis/actions/runs/47649382204) cover the source file and the underlying calculations, not the Power BI report.
