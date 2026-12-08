@@ -11,7 +11,13 @@ Explore the 16,327 release records by region, platform, genre and release period
 
 ![Desktop browser report](docs/screenshots/desktop.jpg)
 
-[Filtered view](docs/screenshots/filtered.jpg) · [Mobile view](docs/screenshots/mobile.jpg)
+### Filtered market analysis
+
+![Japan sales of Nintendo DS releases](docs/screenshots/filtered.jpg)
+
+### Mobile report
+
+<img src="docs/screenshots/mobile.jpg" alt="Mobile market report and release catalogue" width="390">
 
 Generate the standalone report locally:
 
